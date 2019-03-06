@@ -2,7 +2,7 @@ List of Chads/Staceys:
 Chad sun God
 Stacey the Moon God
 
-
+Standard Chads
 Comrade Chadski
 Plaid
 Vlad
