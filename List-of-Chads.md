@@ -1,7 +1,10 @@
 List of Chads/Staceys:
+Tier 4 Characters:
 Chad sun God
 Stacey the Moon God
 
+Regular Characters:
+Chads:
 Standard Chads
 Comrade Chadski
 Plaid
@@ -21,4 +24,7 @@ Ad
 Furry-Chad
 Zombie-Chad
 ChAaAaAaAaAad
+
+Stacey:
+Tracey
 
