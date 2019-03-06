@@ -1,4 +1,8 @@
-List of Chads Normal Chads:
+List of Chads/Staceys:
+Chad sun God
+Stacey the Moon God
+
+
 Comrade Chadski
 Plaid
 Vlad
