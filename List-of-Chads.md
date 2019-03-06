@@ -5,7 +5,7 @@ Stacey the Moon God
 
 Regular Characters:
 Chads:
-Standard Chads
+Standard Chads:
 Comrade Chadski
 Plaid
 Vlad
