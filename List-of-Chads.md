@@ -1,7 +1,7 @@
 List of Chads/Staceys:
 Tier 4 Characters:
 Chad sun God
-Stacey the Moon God
+Kate the Moon God
 
 Regular Characters:
 Chads:
@@ -25,6 +25,5 @@ Furry-Chad
 Zombie-Chad
 ChAaAaAaAaAad
 
-Stacey:
-Tracey
+Kate:
 
